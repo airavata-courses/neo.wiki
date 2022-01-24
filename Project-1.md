@@ -1,1 +1,0 @@
-Details of Project 1 deliverables.
