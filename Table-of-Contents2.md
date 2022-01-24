@@ -1,1 +1,0 @@
-[Home](https://github.com/airavata-courses/neo/wiki)
