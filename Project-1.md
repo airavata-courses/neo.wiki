@@ -10,10 +10,10 @@ Our UI service is exposed on port 4200 in the Docker container and maps to port 
 Hence, UI of our application can be accessed from: ```http://localhost:4200```
 
 3. **Microservices:**
-- [UI Service](https://github.com/airavata-courses/neo/tree/dev-UI)
-- [Gateway Service](https://github.com/airavata-courses/neo/tree/dev-gateway)
-- [Auth Service](https://github.com/airavata-courses/neo/tree/dev-auth)
-- [Data Service](https://github.com/airavata-courses/neo/tree/dev-data-processing)
-- [User Service](https://github.com/airavata-courses/neo/tree/dev-user)
-- [Registry Service](https://github.com/airavata-courses/neo/tree/dev-registry)
-- [Metadata Service](https://github.com/airavata-courses/neo/tree/dev-metadata)
+- [UI Service](https://github.com/airavata-courses/neo/tree/feature-UI)
+- [Gateway Service](https://github.com/airavata-courses/neo/tree/feature-gateway)
+- [Auth Service](https://github.com/airavata-courses/neo/tree/feature-auth)
+- [Data Service](https://github.com/airavata-courses/neo/tree/feature-data-processing)
+- [User Service](https://github.com/airavata-courses/neo/tree/feature-user-register)
+- [Registry Service](https://github.com/airavata-courses/neo/tree/feature-registry)
+- [Metadata Service](https://github.com/airavata-courses/neo/tree/feature-metadata)
