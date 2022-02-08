@@ -6,6 +6,9 @@
 
 The ```dev``` branch contains the ```docker-compose.yml``` configuration file which will pull, build and run all images from our [neoairavata](https://hub.docker.com/u/neoairavataproject) public repository on Docker Hub.
 
+Our UI service is exposed on port 4042 in the Docker container and maps to port 4042 of localhost.
+Hence, UI of our application can be accessed from: ```http://localhost:4042```
+
 3. **Microservices:**
 - [UI Service](https://github.com/airavata-courses/neo/tree/dev-UI)
 - [Gateway Service](https://github.com/airavata-courses/neo/tree/dev-gateway)
