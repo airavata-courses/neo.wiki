@@ -1,6 +1,6 @@
 # Deliverables:
 
-1. [README.md](https://github.com/airavata-courses/neo/blob/main/README.md)
+1. [README.md](https://github.com/airavata-courses/neo/blob/dev/README.md)
 
 2. [Milestone 1 Release](https://github.com/airavata-courses/neo/tree/dev)
 
