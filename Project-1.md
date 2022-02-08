@@ -12,8 +12,9 @@ Hence, UI of our application can be accessed from: ```http://localhost:4200```
 3. **Microservices:**
 - [UI Service](https://github.com/airavata-courses/neo/tree/feature-UI)
 - [Gateway Service](https://github.com/airavata-courses/neo/tree/feature-gateway)
-- [Auth Service](https://github.com/airavata-courses/neo/tree/feature-auth)
-- [Data Service](https://github.com/airavata-courses/neo/tree/feature-data-processing)
-- [User Service](https://github.com/airavata-courses/neo/tree/feature-user-register)
-- [Registry Service](https://github.com/airavata-courses/neo/tree/feature-registry)
+- [Auth Service](https://github.com/airavata-courses/neo/tree/feature-auth-service)
+- [Data Processing Service](https://github.com/airavata-courses/neo/tree/feature-data-preparation-siphon)
+- [User Service](https://github.com/airavata-courses/neo/tree/feature-user-register-service)
+- [Registry Service](https://github.com/airavata-courses/neo/tree/feature-registry-service)
 - [Metadata Service](https://github.com/airavata-courses/neo/tree/feature-metadata)
+- [Database Service](https://github.com/airavata-courses/neo/tree/feature-database-service)
