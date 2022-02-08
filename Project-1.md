@@ -1,8 +1,10 @@
-# Deliverables:
+# Milestone 1 Deliverables:
 
 1. [README.md](https://github.com/airavata-courses/neo/blob/dev/README.md)
 
 2. [Milestone 1 Release](https://github.com/airavata-courses/neo/tree/dev)
+
+The ```dev``` branch contains the docker-compose.yml configuration file which will pull all images from our [neoairavata](https://hub.docker.com/u/neoairavataproject) public repository on Docker Hub.
 
 3. **Microservices:**
 - [UI Service](https://github.com/airavata-courses/neo/tree/dev-UI)
