@@ -6,7 +6,7 @@
 
 [**Project Milestone 2**](https://github.com/airavata-courses/neo/wiki/Project-2)
 - [Testing Overview](https://github.com/airavata-courses/neo/wiki/Testing-Overview)
-- [Load Testing](https://github.com/airavata-courses/neo/wiki/Load-Testing)
+- [Load Testing](https://github.com/airavata-courses/neo/wiki/Load-Testing-for-each-Microservice)
 - [Overall System Load Testing](https://github.com/airavata-courses/neo/wiki/Overall-System-Load-Testing)
 - [Spike Testing](https://github.com/airavata-courses/neo/wiki/Spike-Testing)
 - [Fault Tolerance Testing](https://github.com/airavata-courses/neo/wiki/Fault-Tolerance-Testing)
