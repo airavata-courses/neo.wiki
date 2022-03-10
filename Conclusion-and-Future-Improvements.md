@@ -1,4 +1,4 @@
-# Conclusion and Future Improvements
+
 
 After analyzing the performance of each microservice via load testing, spike testing and fault tolerance testing, we conclude that each microservice (except the data service) can serve a real-time load of up to 250,000 requests with very low error rates (<0.5%) and a throughput ranging from 280 to 500 per second when replica count is kept at 3 instances per container.
 Increasing the number of replicas will increase the throughput as expected keeping the error rate same.
