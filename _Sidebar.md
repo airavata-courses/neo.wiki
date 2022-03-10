@@ -8,8 +8,8 @@
 - [Testing Overview](https://github.com/airavata-courses/neo/wiki/Testing-Overview)
 - [Load Testing](https://github.com/airavata-courses/neo/wiki/Load-Testing)
 - [Overall System Load Testing](https://github.com/airavata-courses/neo/wiki/Overall-System-Load-Testing)
-- [Spike Testing](https://github.com/airavata-courses/neo/wiki/www.google.com)
-- [Fault Tolerance Testing](https://github.com/airavata-courses/neo/wiki/www.google.com)
+- [Spike Testing](https://github.com/airavata-courses/neo/wiki/Spike-Testing)
+- [Fault Tolerance Testing](https://github.com/airavata-courses/neo/wiki/Fault-Tolerance-Testing)
 - [Conclusion & Future Improvements](https://github.com/airavata-courses/neo/wiki/Conclusion-and-Future-Improvements)
 
 [**Project Milestone 3**](https://github.com/airavata-courses/neo/wiki/Project-3)
