@@ -1,4 +1,4 @@
-# Spike Testing
+
 
 Spike testing measures our system behavior in time of sudden change in traffic. 
 Our application was able to cope with change and performed as anticipated with some latency added in response time. 
