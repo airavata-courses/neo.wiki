@@ -1,4 +1,3 @@
-# Fault Tolerance Testing
 
 We performed fault tolerance testing with a replica count of 3 for the data microservice – our heaviest microservice.
 We manually deleted 1 pod while testing for 100 user threads via JMeter to evaluate the performance when 1 pod is down. 
