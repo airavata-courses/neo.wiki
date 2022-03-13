@@ -3,3 +3,5 @@ Welcome to the neo wiki!
 Neo is a microservice architecture based application to visualize Doppler Radar Feed from the NEXRAD system's AWS S3 buckets.
 
 [Project Milestone 1 Wiki](https://github.com/airavata-courses/neo/wiki/Project-1)
+
+[Project Milestone 2 Wiki](https://github.com/airavata-courses/neo/wiki/Project-2)
