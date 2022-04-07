@@ -13,6 +13,10 @@
 - [Conclusion & Future Improvements](https://github.com/airavata-courses/neo/wiki/Conclusion-and-Future-Improvements)
 
 [**Project Milestone 3**](https://github.com/airavata-courses/neo/wiki/Project-3)
+- [Data Assimilation](https://github.com/airavata-courses/neo/wiki/Data-Assimilation)
+- [Architecture Improvements: Message Queues and Caching](https://github.com/airavata-courses/neo/wiki/Architecture-Improvements:-Message-Queues-and-Caching)
+- [CI/CD](https://github.com/airavata-courses/neo/wiki/CI-CD)
+- [Visualization](https://github.com/airavata-courses/neo/wiki/Visualization)
 
 ***
 
