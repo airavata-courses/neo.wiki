@@ -1,4 +1,4 @@
-**Infrastructure Deployment (Infra-as-code): **
+**Infrastructure Deployment (Infra-as-code):**
 
 We are creating our infrastructure with a Kubernetes cluster consisting of 1 master and 2 worker nodes on JetStream VMs. We are no longer using Exosphere and have automated the build of our entire infrastructure using OpenStack API, openrc.sh, Terraform and Ansible playbooks. Our Kubernetes cluster configuration has been done using a custom Kubespray configuration. 
 
