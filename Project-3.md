@@ -8,3 +8,6 @@
 - [Architecture Improvements: Message Queues and Caching](https://github.com/airavata-courses/neo/wiki/Architecture-Improvements:-Message-Queues-and-Caching)
 - [CI/CD and Infrastructure Deployment](https://github.com/airavata-courses/neo/wiki/CI-CD)
 - [Visualization](https://github.com/airavata-courses/neo/wiki/Visualization)
+
+### Note:
+All our CI/CD branches configued in Jenkins can be identified with the suffix "-milestone3"
