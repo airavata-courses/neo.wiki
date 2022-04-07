@@ -1,3 +1,8 @@
+### Team:
+* Nirav Raje (nraje@iu.edu)
+* Rajdeep Singh Chauhan (rajchauh@iu.edu)
+* Shashank Jain (shasjain@iu.edu)
+
 # Milestone 1 Deliverables:
 
 1. [README.md](https://github.com/airavata-courses/neo/blob/dev/README.md)
