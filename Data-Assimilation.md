@@ -7,5 +7,5 @@ Our frontend will utilize a polling mechanism to query our intermediate Redis da
 **Security Note:** 
 We have configured Kubeseal on our master node such that it uses private key of master to perform encryption of the secret values provided in the Kubernetes YAML file. Thus, our NASA credentials are not exposed in our GitHub repository. 
 
-Issue:
-https://github.com/airavata-courses/neo/issues/62 
+**Issue:**
+* https://github.com/airavata-courses/neo/issues/62 
