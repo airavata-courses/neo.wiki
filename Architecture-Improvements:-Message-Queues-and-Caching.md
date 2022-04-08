@@ -10,7 +10,7 @@ We have configured the queues to be durable and messages to be persistent. Hence
 
 **Updated Architecture:**
 
-![Neo System Architecture - Milestone 3 drawio (1)](https://user-images.githubusercontent.com/35288428/162354220-8ad701be-2bfe-452f-8005-cfaef3666200.png)
+![Neo System Architecture - Milestone 3 drawio (2)](https://user-images.githubusercontent.com/35288428/162354864-9fe61268-78b2-4b7b-a24e-248ca28bed04.png)
 
 **Issues:**
 * https://github.com/airavata-courses/neo/issues/55 
