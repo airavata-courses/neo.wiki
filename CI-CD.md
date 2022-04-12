@@ -8,6 +8,9 @@ We have containerized all our services and used Docker Hub to store our images a
 
 For reference, all branches ending with “-milestone3” are currently being configured in Jenkins.  
 
+Visit the below repository readme for details of VM and kubernetes setup:-
+[VM and Kubernetes Setup](https://github.com/airavata-courses/neo/blob/feature-kubernetes-cluster-deployment-config/README.md)
+
 ![image](https://user-images.githubusercontent.com/35288428/162116302-35d734f6-7ce1-4f12-b576-1037302255af.png)
 
 **Issues:**
