@@ -12,4 +12,4 @@
 ### Note:
 All our CI/CD branches configued in Jenkins can be identified with the suffix "-milestone3"
 
-Website Link: https://dull-eagle-11.loca.lt/
+Website Link: http://projectneo.ignorelist.com:32000/
