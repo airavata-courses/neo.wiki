@@ -20,6 +20,7 @@
 
 [**Project Milestone 4**](https://github.com/airavata-courses/neo/wiki/Project-4)
 - [Rancher Setup](https://github.com/airavata-courses/neo/wiki/Rancher-Setup)
+- [Kubernetes Cluster Deployment using Rancher](https://github.com/airavata-courses/neo/wiki/cluster-using-rancher)
 
 ***
 
