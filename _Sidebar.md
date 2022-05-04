@@ -18,6 +18,9 @@
 - [CI/CD and Infrastructure Deployment](https://github.com/airavata-courses/neo/wiki/CI-CD)
 - [Visualization](https://github.com/airavata-courses/neo/wiki/Visualization)
 
+[**Project Milestone 4**](https://github.com/airavata-courses/neo/wiki/Project-4)
+- [Rancher Setup](https://github.com/airavata-courses/neo/wiki/Rancher-Setup)
+
 ***
 
 ### Documentation
