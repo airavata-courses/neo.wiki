@@ -24,7 +24,8 @@
 - [Setting cert-manager, keycloak, consul, vault and MySQL](https://github.com/airavata-courses/neo/wiki/setting-up-cluster-for-custos-deployment)
 - [Custos Deployment](https://github.com/airavata-courses/neo/wiki/custos-deployment-on-cluster)
 - [JMeter Testing for Custos Deployment with Python SDK](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment)
-
+   - [Overview](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#overview---jmeter-testing-for-custos-deployment-using-custos-python-sdk)
+   - [Create User](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#user-management-client---create-user)
 ***
 
 ### Documentation
