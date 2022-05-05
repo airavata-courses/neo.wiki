@@ -35,7 +35,7 @@ Pods started restarting after processing just 30 requests when a load of 300 con
 
 ![300 requests summary report - 82 error](https://user-images.githubusercontent.com/35288428/166871514-1de9844a-df79-486b-a862-3c46ec5de04c.png)
 
-### Stress Testing (1000 requests)
+### Stress Testing (1000 requests; 100 threads)
 #### Aggregate Graph - Throughput: 6.5/sec, Error %: 0
 ![aggregate graph](https://user-images.githubusercontent.com/35288428/166880803-9b10a64e-16d7-4787-ab7a-99302c0c9f00.png)
 
@@ -80,7 +80,7 @@ With a load of 300 concurrent requests, failures started appearing after process
 #### Summary Report
 ![userupdate 300 error rate is 70](https://user-images.githubusercontent.com/35288428/166876408-dd5ce6ba-acc5-4e4d-9392-250d8245fd4e.png)
 
-### Stress Testing (500 requests)
+### Stress Testing (500 requests; 100 threads)
 
 #### Aggregate Graph - Throughput: 28.8/min, Error %: 0
 ![aggregate graph 500 requests](https://user-images.githubusercontent.com/35288428/166876434-8db70440-2f05-45b9-8034-2a96bdac589b.png)
@@ -102,7 +102,7 @@ Failure point was seen at a load of 300 concurrent requests, after processing 62
 #### Summary Report
 ![summary report 300 request 68 error rate](https://user-images.githubusercontent.com/35288428/166877014-9e971538-2db3-4fad-ab7e-184e529d2960.png)
 
-### Stress Testing (2500 requests)
+### Stress Testing (2500 requests; 50 threads)
 
 #### Aggregate Graph - Throughput: 4.0/sec, Error %: 0 
 ![aggregate graph](https://user-images.githubusercontent.com/35288428/166877041-1adfc14f-0d26-4718-9acf-2798d818e8b7.png)
@@ -135,7 +135,7 @@ Failure point was seen at a load of 300 concurrent requests, after processing 62
 ![summary report 1000 requests 70 error rate](https://user-images.githubusercontent.com/35288428/166877352-d8c98731-d74d-44b6-ace6-020d37fd9034.png)
 
 
-### Stress Testing (5000 requests)
+### Stress Testing (5000 requests; 250 threads)
 
 #### Aggregate Graph - Throughput: 8.4/sec, Error %: 0 
 ![5000 stress test aggregate graph](https://user-images.githubusercontent.com/35288428/166877429-990ca9fa-488e-4cfb-9131-02f7262bde43.png)
@@ -163,7 +163,7 @@ Failure point was seen at a load of 300 concurrent requests, after processing 62
 ![summary report 44 error rate](https://user-images.githubusercontent.com/35288428/166877647-cea8741c-364c-47ed-a2e9-f5d5df8ef165.png)
 
 
-### Stress Testing (1000 requests)
+### Stress Testing (1000 requests; 125 threads)
 
 #### Aggregate Graph - Throughput: 1.6/sec, Error %: 0
 ![aggregate graph 1000](https://user-images.githubusercontent.com/35288428/166877671-63e15a83-4cd7-4ac1-837c-37ffcf97c80d.png)
@@ -186,7 +186,7 @@ A large batch of requests failed after 72.
 #### Summary Report
 ![300 summary report - error rate 61](https://user-images.githubusercontent.com/35288428/166878048-d614b4d1-bca0-4279-aaa3-89a5d1ab7374.png)
 
-### Stress Testing (1000 requests)
+### Stress Testing (1000 requests; 50 threads)
 
 #### Aggregate Graph - Throughput: 2.6/sec, Error %: 0
 ![aggregate graph](https://user-images.githubusercontent.com/35288428/166878059-1b2e8db3-f220-4fce-82c9-686170e0cfa6.png)
@@ -209,7 +209,7 @@ With a load of 300 concurrent threads, requests started failing after processing
 ![300 requests 17 error rate](https://user-images.githubusercontent.com/35288428/166878364-5d0af69a-e94f-42b5-bc0f-2774e2919f63.png)
 
 
-### Stress Testing (2000 requests)
+### Stress Testing (2000 requests; 150 threads)
 
 #### Aggregate Graph - Throughput: 6.0/sec, Error %: 0
 ![aggregate graph](https://user-images.githubusercontent.com/35288428/166879294-56ba20fb-24e9-4f3f-b18b-7efaf7d355b9.png)
