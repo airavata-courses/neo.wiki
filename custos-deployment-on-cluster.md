@@ -167,3 +167,4 @@ It will output:-
 
 13. A sample request performed on the setup custos:-
 
+![image](https://user-images.githubusercontent.com/9477137/167028011-e0fe287e-1686-4093-ab4a-a9c78e6bcd3e.png)
