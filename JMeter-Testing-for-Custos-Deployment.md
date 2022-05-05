@@ -1,8 +1,9 @@
 ## Overview - JMeter Testing for Custos Deployment using Custos Python SDK
 
 #### Testing Strategy
-* We performed load testing, stress testing, and failure point detection for the Custos microservices using JMeter.
-* In our approach, we have first tried to identify the point of failure for each microservice/management client by increasing the concurrent load on each microservice. We observed that all microservices/endpoints could handle a load of 100 services well. 
+* We performed stress testing and load testing on the Custos microservices using JMeter. The purpose of stress testing is to detect the failure point for the Custos services. We keep increasing the number of concurrent user threads till the service fails. 
+The purpose of load testing is to inspect the performance of the system when it has been subjected to a significant load of requests over a certain amount of time.
+* In our approach, we have first tried to identify the point of failure for each microservice/management client by increasing the concurrent load on each microservice. We observed that all microservices/endpoints could handle a load of 100 concurrent threads well. 
 * We slowly increased the concurrent thread count in increments of 50 and noted the point where the requests started failing and demonstrated a significant increase in error rate.
 * After noting down the maximum concurrent thread count the service could handle, we increased the loop count in JMeter for stress testing. We have stress tested the services with requests ranging from 2500 to 5000 (ramp-up period of 1 second) where we had 100-150 concurrent threads running.
 
