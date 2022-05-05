@@ -35,7 +35,7 @@ Pods started restarting after processing just 30 requests when a load of 300 con
 
 ![300 requests summary report - 82 error](https://user-images.githubusercontent.com/35288428/166871514-1de9844a-df79-486b-a862-3c46ec5de04c.png)
 
-### Stress Testing (1000 requests; 100 threads)
+### Stress Testing (5000 requests; 100 threads)
 #### Aggregate Graph - Throughput: 6.5/sec, Error %: 0
 ![aggregate graph](https://user-images.githubusercontent.com/35288428/166880803-9b10a64e-16d7-4787-ab7a-99302c0c9f00.png)
 
