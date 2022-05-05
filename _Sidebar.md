@@ -25,7 +25,15 @@
 - [Custos Deployment](https://github.com/airavata-courses/neo/wiki/custos-deployment-on-cluster)
 - [JMeter Testing for Custos Deployment with Python SDK](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment)
    - [Overview](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#overview---jmeter-testing-for-custos-deployment-using-custos-python-sdk)
+   - [Find Users by Limit](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#user-management-client---find-users-by-count)
    - [Create User](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#user-management-client---create-user)
+   - [Update User](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#user-management-client---update-user)
+   - [Create Group](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#group-management-client---create-group)
+   - [Add User to Group](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#group-management-client---add-user-to-group)
+   - [Create Entity](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#entity-management-client---create-entity)
+   - [Share Entity with Users](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#sharing-management-client---share-entity-with-users)
+   - [Share Entity with Groups](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#sharing-management-client---share-entity-with-groups)
+
 ***
 
 ### Documentation
