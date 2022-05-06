@@ -11,16 +11,16 @@ Neo is a microservice architecture based application to visualize Doppler Radar 
 
 - [Project Milestone 4 Wiki](https://github.com/airavata-courses/neo/wiki/Project-4)
 
+***
 ### Napkin Diagram:
 
 ![Neo Napkin Diagram 3 drawio](https://user-images.githubusercontent.com/35288428/167030786-05d23df7-cd0f-425c-9ae1-9f616781eec8.png)
-
-
+***
 ### System Architecture Diagram:
 
 ![image](https://user-images.githubusercontent.com/35288428/167029768-2f9119cc-aa69-4cc6-be77-39a28ed1e674.png)
-
-### Visualizations Generated for NEXRAD and NASA
+***
+### Visualizations Generated for NEXRAD and NASA datasets
 
 #### NEXRAD Data Visualized:
 
