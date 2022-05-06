@@ -34,6 +34,7 @@
    - [Create Entity](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#entity-management-client---create-entity)
    - [Share Entity with Users](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#sharing-management-client---share-entity-with-users)
    - [Share Entity with Groups](https://github.com/airavata-courses/neo/wiki/JMeter-Testing-for-Custos-Deployment#sharing-management-client---share-entity-with-groups)
+- [Custos - Suggested Improvements](https://github.com/airavata-courses/neo/wiki/Custos---Suggested-Improvements)
 
 ***
 
