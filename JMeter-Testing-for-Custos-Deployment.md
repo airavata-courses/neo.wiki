@@ -119,7 +119,7 @@ Failure point was seen at a load of 300 concurrent requests, after processing 62
 ### Failure Point Detection
 * With 150 concurrent requests, the error rate was around 0.67%.
 * With 300 concurrent requests, the error rate was around 6.67%.
-* With 1000 concurrent requests, the error rate spike up to ~70%.
+* With 1000 concurrent requests, the error rate spiked up to ~70%.
 
 #### Result Table
 ![results table 300 requests 6 67 error rate](https://user-images.githubusercontent.com/35288428/166877193-8376db91-5847-4e27-9baa-f62364a645e3.png)
