@@ -218,22 +218,7 @@ With a load of 300 concurrent threads, requests started failing after processing
 #### Response Time Graph
 ![response time graph](https://user-images.githubusercontent.com/35288428/166879307-caab7fa8-a3e5-4ad9-b1ca-b2c46aad749a.png)
 
-***
 
-## ABC Client - ABC
-**Tested Functionality:** abc()
-
-### Failure Point Detection
-
-#### Result Table
-
-#### Summary Report
-
-### Stress Testing (x requests)
-
-#### Aggregate Graph - Throughput: , Error %: 
-
-#### Response Time Graph
 
 
 
